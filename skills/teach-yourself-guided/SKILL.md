@@ -1,6 +1,6 @@
 ---
 name: teach-yourself-guided
-description: Reason through a task with the user one step at a time, using explanation to test understanding and pausing for discussion and agreement. Use when asked to teach yourself or reason pedagogically together with the user.
+description: Reason through a task with the user one step at a time, using explanation to test understanding and pausing for discussion and agreement. Use when the user requests this reasoning method in guided mode, explicitly or through established task context. Do not use for independent work followed by an explanation; use teach-yourself instead. If the method is requested but the mode is unclear, ask the user to choose independent or guided before starting; do not default to either.
 ---
 
 # Teach yourself: guided

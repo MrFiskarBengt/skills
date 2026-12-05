@@ -1,6 +1,6 @@
 ---
 name: teach-yourself
-description: Reason independently through a task using explanation to test your understanding, then act or answer. Use when asked to teach yourself or reason pedagogically while working independently.
+description: Reason independently through a task using explanation to test your understanding, then act or answer. Use when the user requests this reasoning method in independent mode, explicitly or through established task context. Do not use for stepwise discussion and agreement; use teach-yourself-guided instead. If the method is requested but the mode is unclear, ask the user to choose independent or guided before starting; do not default to either.
 ---
 
 # Teach yourself
